@@ -289,29 +289,3 @@ curl -X GET http://localhost:8080/api/v1/incident/config
   "endpoint": "https://openrouter.ai/api/v1",
   "status": "UP"
 }
-```
-
----
-
-## 6. Hướng dẫn Đóng gói & Đẩy mã nguồn lên GitHub
-
-Để đưa bài tập này lên GitHub Repository độc lập:
-
-```bash
-# 1. Di chuyển vào thư mục bài tập
-cd "c:/Users/ACER/3D Objects/IT213/Session04/IT213_Session04_BT1_PhamThanhPhong_N24DTCN120"
-
-# 2. Khởi tạo Git repository
-git init
-git branch -M main
-
-# 3. Add remote repository
-git remote add origin https://github.com/IT213-PTP/IT213_Session04_BT1_PhamThanhPhong_N24DTCN120.git
-
-# 4. Commit mã nguồn và đẩy lên GitHub
-git add .
-git commit -m "feat: complete Session 04 BT1 Multi-environment Spring AI Profile configuration"
-git push -u origin main
-```
-
-Link nộp bài GitHub: [https://github.com/IT213-PTP/IT213_Session04_BT1_PhamThanhPhong_N24DTCN120](https://github.com/IT213-PTP/IT213_Session04_BT1_PhamThanhPhong_N24DTCN120)
